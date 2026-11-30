@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "TradeMind · Freedom System",
+  "short_name": "TradeMind",
+  "start_url": "./#dashboard",
+  "display": "standalone",
+  "background_color": "#0b130e",
+  "theme_color": "#0b130e",
+  "lang": "es",
+  "icons": [
+    {"src":"halcon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"halcon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
