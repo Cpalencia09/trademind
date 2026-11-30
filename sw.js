@@ -1,5 +1,5 @@
-const version='trademind-shell-v5';
-const shell=['./','./trademind.css?v=1','./motion.css?v=2','./interface.css?v=4','./trademind.mjs?v=4','./games.mjs?v=2','./metrics.mjs','./halcon.png','./trademind.webmanifest?v=5','./halcon-192.png','./halcon-512.png','./freedom-system-touch.png','./freedom-system-maskable.png'];
+const version='trademind-shell-v6';
+const shell=['./','./trademind.css?v=1','./motion.css?v=2','./interface.css?v=6','./trademind.mjs?v=4','./games.mjs?v=2','./metrics.mjs','./halcon.png','./trademind.webmanifest?v=5','./halcon-192.png','./halcon-512.png','./freedom-system-touch.png','./freedom-system-maskable.png'];
 self.addEventListener('install', event=>{
   event.waitUntil(caches.open(version).then(cache=>cache.addAll(shell)).then(()=>self.skipWaiting()));
 });
